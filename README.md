@@ -11,7 +11,7 @@
 | 蔡予晨(組長) | 與翁子捷共同:引擎與測試執行、R 精確解與圖表、實驗重跑與比對、網站、報告與簡報;手算 5 人局;主持使用者甲的試用 |
 | 翁子捷 | 與蔡予晨共同:同上;手算 5 人局;主持使用者乙的試用 |
 
-兩人都參與程式與文件,面對面一起進行並互相審查。各人的具體貢獻見 `docs/contributions.md`。
+兩人都參與程式與文件,面對面一起進行。各人的具體貢獻見 `docs/contributions.md`。
 
 ## 專案在做什麼
 - 規則:狼人佔 1/3、屠邊勝利。6 人(預言家、女巫)、9 人(預言家、女巫、獵人)、12 人(預言家、女巫、獵人、守衛)。
@@ -31,7 +31,7 @@
 | `results.csv` | 實驗結果。欄位說明見 `docs/data_dictionary.md` |
 
 ## 環境
-- Python 3.12 到 3.15 都測試過(Linux 與 Windows),只用標準函式庫,不需要安裝套件(`requirements.txt` 為空)。
+- 已在 Windows(Python 3.15)與 Linux 測試過,只用標準函式庫,不需要安裝套件(`requirements.txt` 為空)。
 - R 只用 base R。R 版本與 sessionInfo():見 docs/sessionInfo.txt(R 4.5.1,Windows 11)。
 - Windows 畫圖用字型 Microsoft JhengHei;其他系統請改 `plot_results.R` 裡的字型名稱。
 
@@ -56,7 +56,7 @@ python run_experiment.py   # 約 1 分鐘(2 核心),輸出 results.csv
 Rscript plot_results.R     # 圖與 balance_table.csv
 python build_site_data.py results.csv assets/data.js
 ```
-種子由設定字串算出,固定不變:同一份程式在不同電腦跑,`results.csv` 逐位元相同(Windows/Python 3.15 與 Linux/Python 3.12 已比對 390 格,無差異)。
+種子由設定字串算出,固定不變:同一份程式在不同電腦跑,`results.csv` 逐位元相同(Windows/Python 3.15 與 Linux 已比對 390 格,無差異)。
 
 ## 已知問題與限制
 - 參數與規則是假設。6 人預女板是自訂板子,6、12 人局由 9 人局外推。
