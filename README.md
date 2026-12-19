@@ -3,7 +3,7 @@
 程式設計與統計軟體(115-1)期末專題。用蒙地卡羅模擬比較 6、9、12 人局狼人殺在不同「好人推理能力 q」下的好人勝率。
 
 - 成果網站:https://infostat.nccu.edu.tw/StatSoft115/23/
-- 版本:交件版本標籤 `final-v1.0`(commit SHA:**待填**)
+- 版本:交件版本標籤 `final-v1.0`(對應的 commit SHA 記在報告與網頁)
 
 ## 成員與責任
 | 成員 | 責任 |
@@ -32,7 +32,7 @@
 
 ## 環境
 - Python 3.12 到 3.15 都測試過(Linux 與 Windows),只用標準函式庫,不需要安裝套件(`requirements.txt` 為空)。
-- R 只用 base R。R 版本與 `sessionInfo()`:**待填**(請在自己的 R 執行 `sessionInfo()` 後貼到 `docs/sessionInfo.txt`)。
+- R 只用 base R。R 版本與 sessionInfo():見 docs/sessionInfo.txt(R 4.5.1,Windows 11)。
 - Windows 畫圖用字型 Microsoft JhengHei;其他系統請改 `plot_results.R` 裡的字型名稱。
 
 ## 最小範例(約 1 秒)
